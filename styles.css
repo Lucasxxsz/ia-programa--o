@@ -6,8 +6,8 @@
 }
 
 body {
-    background-color: #09090b;
-    color: #e4eae7;
+    background-color: #0d0a1a;
+    color: #e2dff0;
     padding: 60px;
     display: flex;
     flex-direction: column;
@@ -16,16 +16,16 @@ body {
 
 h1 {
     font-size: 40px;
-    color: #fafafa;
+    color: #f5f3ff;
     font-weight: bold;
 }
 
 span {
-    color: #22c55e;
+    color: #a855f7;
 }
 
 p {
-    color: #71717a;
+    color: #6b7280;
     margin: 10px;
 }
 
@@ -34,10 +34,10 @@ textarea {
     max-width: 640px;
     width: 100%;
     padding: 16px;
-    border: 1px solid #27272a;
+    border: 1px solid #2e1f4a;
     border-radius: 10px;
-    background-color: #141419;
-    color: #fafafa;
+    background-color: #13102a;
+    color: #f5f3ff;
     outline: none;
     margin-bottom: 20px;
 }
@@ -45,23 +45,23 @@ textarea {
 button {
     width: 100%;
     max-width: 640px;
-    background-color: #22c55e;
+    background-color: #a855f7;
     font-size: 16px;
     font-weight: bold;
     border-radius: 10px;
     border: none;
     padding: 15px;
     cursor: pointer;
-
+    color: #f5f3ff;
 }
 
 .bloco-codigo{
-background-color: #141419;
-border: 1px solid #27212A;
+background-color: #13102a;
+border: 1px solid #2e1f4a;
 border-radius: 12px;
 padding: 16px;
 font-size: 14px;
-color: #34d399;
+color: #c084fc;
 line-height: 2;
 overflow: auto;
 width: 100%;
@@ -75,9 +75,9 @@ white-space: pre-wrap;
     max-width: 450px;
     height: 100%;
     min-height:  350px;
-    border: 1px solid #21212a;
+    border: 1px solid #2e1f4a;
     border-radius: 12px;
-    background-color: #141419;
+    background-color: #13102a;
     max-height: 450px;
     margin:10px;
 
