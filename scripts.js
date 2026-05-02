@@ -5,13 +5,13 @@ let endereco = "https://api.groq.com/openai/v1/chat/completions"
 async function gerarCodigo() {
     let textoUsuario = document.querySelector(".caixa-texto").value
 let blocoCodigo = document.querySelector(".bloco-codigo")
-let resultadoCodigo = document.querySelector(".resultado-codigo") 
+let resultadoCodigo = document.querySelector(".resultado-codigo")
 
     let resposta = await fetch(endereco, {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
-            "Authorization": "Bearer SUA_CHAVE_GROQ_AQUI "
+            "Authorization": "Bearer " + chave
         },
         body: JSON.stringify({
             model: "llama-3.3-70b-versatile",
